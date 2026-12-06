@@ -13,7 +13,7 @@
   
   <header id=head class="head with-buttons">
    <a href=https://whatwg.org/ class=logo><img width=100 alt=WHATWG crossorigin="" class=darkmode-aware src=https://resources.whatwg.org/logo.svg height=100></a>
-   <hgroup><h1 class=allcaps>HTML</h1><p id=living-standard>Living Standard — Last Updated <span class=pubdate>30 October 2026</span></hgroup>
+   <hgroup><h1 class=allcaps>HTML</h1><p id=living-standard>Living Standard — Last Updated <span class=pubdate>5 December 2026</span></hgroup>
    
    
 
@@ -312,6 +312,7 @@
          <code id=elements-3:attr-input-size><a href=input.html#attr-input-size>size</a></code>;
          <code id=elements-3:attr-input-src><a href=input.html#attr-input-src>src</a></code>;
          <code id=elements-3:attr-input-step><a href=input.html#attr-input-step>step</a></code>;
+         <code id=elements-3:attr-input-switch><a href=input.html#attr-input-switch>switch</a></code>;
          <code id=elements-3:attr-input-type><a href=input.html#attr-input-type>type</a></code>;
          <code id=elements-3:attr-input-value><a href=input.html#attr-input-value>value</a></code>;
          <code id=elements-3:attr-dim-width-4><a href=embedded-content-other.html#attr-dim-width>width</a></code><td><code id=elements-3:htmlinputelement><a href=input.html#htmlinputelement>HTMLInputElement</a></code><tr><th><code id=elements-3:the-ins-element><a href=edits.html#the-ins-element>ins</a></code><td>An addition to the document<td><a href=dom.html#flow-content-2 id=elements-3:flow-content-2-72>flow</a>;
@@ -823,7 +824,7 @@
       <a href=custom-elements.html#autonomous-custom-element id=element-content-categories:autonomous-custom-element-2>autonomous custom elements</a>;
       <a href=dom.html#text-content id=element-content-categories:text-content-2>Text</a>
      <td>
-      <code id=element-content-categories:the-area-element-2><a href=image-maps.html#the-area-element>area</a></code> (if it is a descendant of a  <code id=element-content-categories:the-map-element-4><a href=image-maps.html#the-map-element>map</a></code> element);
+      <code id=element-content-categories:the-area-element-2><a href=image-maps.html#the-area-element>area</a></code> (if it is a descendant of a <code id=element-content-categories:the-map-element-4><a href=image-maps.html#the-map-element>map</a></code> element);
       <code id=element-content-categories:the-link-element-3><a href=semantics.html#the-link-element>link</a></code> (if it is <a id=element-content-categories:allowed-in-the-body-2 href=semantics.html#allowed-in-the-body>allowed in the body</a>);
       <code id=element-content-categories:the-meta-element-3><a href=semantics.html#the-meta-element>meta</a></code> (if the <code id=element-content-categories:names:-the-itemprop-attribute-2><a href=microdata.html#names:-the-itemprop-attribute>itemprop</a></code> attribute is present)
 
@@ -1204,6 +1205,10 @@
      <td> "<code id=attributes-3:attr-crossorigin-anonymous-keyword><a href=urls-and-fetching.html#attr-crossorigin-anonymous-keyword>anonymous</a></code>";
           "<code id=attributes-3:attr-crossorigin-use-credentials-keyword><a href=urls-and-fetching.html#attr-crossorigin-use-credentials-keyword>use-credentials</a></code>";
           the empty string
+    <tr><th> <code>customelementregistry</code>
+     <td> <a href=custom-elements.html#the-customelementregistry-attribute id=attributes-3:the-customelementregistry-attribute>HTML elements</a>
+     <td> Whether the parser should leave the element's custom element registry null
+     <td> <a id=attributes-3:boolean-attribute-8 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>data</code>
      <td> <code id=attributes-3:attr-object-data><a href=iframe-embed-object.html#attr-object-data>object</a></code>
      <td> Address of the resource
@@ -1235,11 +1240,11 @@
     <tr><th> <code>default</code>
      <td> <code id=attributes-3:attr-track-default><a href=media.html#attr-track-default>track</a></code>
      <td> Enable the track if no other <a id=attributes-3:text-track href=media.html#text-track>text track</a> is more suitable
-     <td> <a id=attributes-3:boolean-attribute-8 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-9 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>defer</code>
      <td> <code id=attributes-3:attr-script-defer><a href=scripting.html#attr-script-defer>script</a></code>
      <td> Defer script execution
-     <td> <a id=attributes-3:boolean-attribute-9 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-10 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>dir</code>
      <td> <a href=dom.html#attr-dir id=attributes-3:attr-dir>HTML elements</a>
      <td> <a href=dom.html#the-directionality id=attributes-3:the-directionality>The text directionality</a> of the element
@@ -1262,15 +1267,15 @@
           <code id=attributes-3:attr-fe-disabled-4><a href=form-control-infrastructure.html#attr-fe-disabled>textarea</a></code>;
           <a href=form-control-infrastructure.html#attr-fe-disabled id=attributes-3:attr-fe-disabled-5>form-associated custom elements</a>
      <td> Whether the form control is disabled
-     <td> <a id=attributes-3:boolean-attribute-10 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-11 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>disabled</code>
      <td> <code id=attributes-3:attr-fieldset-disabled><a href=form-elements.html#attr-fieldset-disabled>fieldset</a></code>
      <td> Whether the descendant form controls, except any inside <code id=attributes-3:the-legend-element><a href=form-elements.html#the-legend-element>legend</a></code>, are disabled
-     <td> <a id=attributes-3:boolean-attribute-11 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-12 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>disabled</code>
      <td> <code id=attributes-3:attr-link-disabled><a href=semantics.html#attr-link-disabled>link</a></code>
      <td> Whether the link is disabled
-     <td> <a id=attributes-3:boolean-attribute-12 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-13 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>download</code>
      <td> <code id=attributes-3:attr-hyperlink-download><a href=links.html#attr-hyperlink-download>a</a></code>;
           <code id=attributes-3:attr-hyperlink-download-2><a href=links.html#attr-hyperlink-download>area</a></code>
@@ -1346,7 +1351,7 @@
      <td> <code id=attributes-3:attr-fs-formnovalidate><a href=form-control-infrastructure.html#attr-fs-formnovalidate>button</a></code>;
           <code id=attributes-3:attr-fs-formnovalidate-2><a href=form-control-infrastructure.html#attr-fs-formnovalidate>input</a></code>
      <td> Bypass form control validation for <a id=attributes-3:form-submission-2-8 href=form-control-infrastructure.html#form-submission-2>form submission</a>
-     <td> <a id=attributes-3:boolean-attribute-13 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-14 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>formtarget</code>
      <td> <code id=attributes-3:attr-fs-formtarget><a href=form-control-infrastructure.html#attr-fs-formtarget>button</a></code>;
           <code id=attributes-3:attr-fs-formtarget-2><a href=form-control-infrastructure.html#attr-fs-formtarget>input</a></code>
@@ -1364,7 +1369,7 @@
     <tr><th> <code>headingreset</code>
      <td> <a href=sections.html#attr-headingreset id=attributes-3:attr-headingreset>HTML elements</a>
      <td> Prevents a heading offset computation from traversing beyond the element with the attribute
-     <td> <a id=attributes-3:boolean-attribute-14 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-15 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>height</code>
      <td> <code id=attributes-3:attr-canvas-height><a href=canvas.html#attr-canvas-height>canvas</a></code>;
           <code id=attributes-3:attr-dim-height><a href=embedded-content-other.html#attr-dim-height>embed</a></code>;
@@ -1427,7 +1432,7 @@
     <tr><th> <code>inert</code>
      <td> <a href=interaction.html#the-inert-attribute id=attributes-3:the-inert-attribute>HTML elements</a>
      <td> Whether the element is <a id=attributes-3:inert href=interaction.html#inert>inert</a>.
-     <td> <a id=attributes-3:boolean-attribute-15 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-16 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>inputmode</code>
      <td> <a href=interaction.html#attr-inputmode id=attributes-3:attr-inputmode>HTML elements</a>
      <td> Hint for selecting an input modality
@@ -1451,7 +1456,7 @@
     <tr><th> <code>ismap</code>
      <td> <code id=attributes-3:attr-img-ismap><a href=embedded-content.html#attr-img-ismap>img</a></code>
      <td> Whether the image is a server-side image map
-     <td> <a id=attributes-3:boolean-attribute-16 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-17 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>itemid</code>
      <td> <a href=microdata.html#attr-itemid id=attributes-3:attr-itemid>HTML elements</a>
      <td> <a id=attributes-3:global-identifier href=microdata.html#global-identifier>Global identifier</a> for a microdata item
@@ -1467,7 +1472,7 @@
     <tr><th> <code>itemscope</code>
      <td> <a href=microdata.html#attr-itemscope id=attributes-3:attr-itemscope>HTML elements</a>
      <td> Introduces a microdata item
-     <td> <a id=attributes-3:boolean-attribute-17 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-18 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>itemtype</code>
      <td> <a href=microdata.html#attr-itemtype id=attributes-3:attr-itemtype>HTML elements</a>
      <td> <a id=attributes-3:item-types href=microdata.html#item-types>Item types</a> of a microdata item
@@ -1506,7 +1511,7 @@
      <td> <code id=attributes-3:attr-media-loop><a href=media.html#attr-media-loop>audio</a></code>;
           <code id=attributes-3:attr-media-loop-2><a href=media.html#attr-media-loop>video</a></code>
      <td> Whether to loop the <a id=attributes-3:media-resource-2 href=media.html#media-resource>media resource</a>
-     <td> <a id=attributes-3:boolean-attribute-18 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-19 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>low</code>
      <td> <code id=attributes-3:attr-meter-low><a href=form-elements.html#attr-meter-low>meter</a></code>
      <td> High limit of low range
@@ -1555,12 +1560,12 @@
      <td> <code id=attributes-3:attr-input-multiple><a href=input.html#attr-input-multiple>input</a></code>;
           <code id=attributes-3:attr-select-multiple><a href=form-elements.html#attr-select-multiple>select</a></code>
      <td> Whether to allow multiple values
-     <td> <a id=attributes-3:boolean-attribute-19 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-20 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>muted</code>
      <td> <code id=attributes-3:attr-media-muted><a href=media.html#attr-media-muted>audio</a></code>;
           <code id=attributes-3:attr-media-muted-2><a href=media.html#attr-media-muted>video</a></code>
      <td> Whether to mute the <a id=attributes-3:media-resource-3 href=media.html#media-resource>media resource</a> by default
-     <td> <a id=attributes-3:boolean-attribute-20 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-21 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>name</code>
      <td> <code id=attributes-3:attr-fe-name><a href=form-control-infrastructure.html#attr-fe-name>button</a></code>;
           <code id=attributes-3:attr-fe-name-2><a href=form-control-infrastructure.html#attr-fe-name>fieldset</a></code>;
@@ -1599,7 +1604,7 @@
     <tr><th> <code>nomodule</code>
      <td> <code id=attributes-3:attr-script-nomodule><a href=scripting.html#attr-script-nomodule>script</a></code>
      <td> Prevents execution in user agents that support <a href=webappapis.html#module-script id=attributes-3:module-script>module scripts</a>
-     <td> <a id=attributes-3:boolean-attribute-21 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-22 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>nonce</code>
      <td> <a href=urls-and-fetching.html#attr-nonce id=attributes-3:attr-nonce>HTML elements</a>
      <td> Cryptographic nonce used in <cite>Content Security Policy</cite> checks <a href=references.html#refsCSP>[CSP]</a>
@@ -1607,15 +1612,15 @@
     <tr><th> <code>novalidate</code>
      <td> <code id=attributes-3:attr-fs-novalidate><a href=form-control-infrastructure.html#attr-fs-novalidate>form</a></code>
      <td> Bypass form control validation for <a id=attributes-3:form-submission-2-12 href=form-control-infrastructure.html#form-submission-2>form submission</a>
-     <td> <a id=attributes-3:boolean-attribute-22 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-23 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>open</code>
      <td> <code id=attributes-3:attr-details-open><a href=interactive-elements.html#attr-details-open>details</a></code>
      <td> Whether the details are visible
-     <td> <a id=attributes-3:boolean-attribute-23 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-24 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>open</code>
      <td> <code id=attributes-3:attr-dialog-open><a href=interactive-elements.html#attr-dialog-open>dialog</a></code>
      <td> Whether the dialog box is showing
-     <td> <a id=attributes-3:boolean-attribute-24 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-25 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>optimum</code>
      <td> <code id=attributes-3:attr-meter-optimum><a href=form-elements.html#attr-meter-optimum>meter</a></code>
      <td> Optimum value in gauge
@@ -1637,7 +1642,7 @@
     <tr><th> <code>playsinline</code>
      <td> <code id=attributes-3:attr-video-playsinline><a href=media.html#attr-video-playsinline>video</a></code>
      <td> Encourage the user agent to display video content within the element's playback area
-     <td> <a id=attributes-3:boolean-attribute-25 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-26 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>popover</code>
      <td> <a href=popover.html#attr-popover id=attributes-3:attr-popover>HTML elements</a>
      <td> Makes the element a <a href=popover.html#attr-popover id=attributes-3:attr-popover-2>popover</a> element
@@ -1673,11 +1678,11 @@
      <td> <code id=attributes-3:attr-input-readonly><a href=input.html#attr-input-readonly>input</a></code>;
           <code id=attributes-3:attr-textarea-readonly><a href=form-elements.html#attr-textarea-readonly>textarea</a></code>
      <td> Whether to allow the value to be edited by the user
-     <td> <a id=attributes-3:boolean-attribute-26 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-27 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>readonly</code>
      <td> <a href=custom-elements.html#attr-face-readonly id=attributes-3:attr-face-readonly>form-associated custom elements</a>
      <td> Affects <code id=attributes-3:dom-elementinternals-willvalidate><a href=form-control-infrastructure.html#dom-elementinternals-willvalidate>willValidate</a></code>, plus any behavior added by the custom element author
-     <td> <a id=attributes-3:boolean-attribute-27 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-28 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>referrerpolicy</code>
      <td> <code id=attributes-3:attr-hyperlink-referrerpolicy><a href=links.html#attr-hyperlink-referrerpolicy>a</a></code>;
           <code id=attributes-3:attr-hyperlink-referrerpolicy-2><a href=links.html#attr-hyperlink-referrerpolicy>area</a></code>;
@@ -1701,11 +1706,11 @@
           <code id=attributes-3:attr-select-required><a href=form-elements.html#attr-select-required>select</a></code>;
           <code id=attributes-3:attr-textarea-required><a href=form-elements.html#attr-textarea-required>textarea</a></code>
      <td> Whether the control is required for <a id=attributes-3:form-submission-2-13 href=form-control-infrastructure.html#form-submission-2>form submission</a>
-     <td> <a id=attributes-3:boolean-attribute-28 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-29 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>reversed</code>
      <td> <code id=attributes-3:attr-ol-reversed><a href=grouping-content.html#attr-ol-reversed>ol</a></code>
      <td> Number the list backwards
-     <td> <a id=attributes-3:boolean-attribute-29 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-30 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>rows</code>
      <td> <code id=attributes-3:attr-textarea-rows><a href=form-elements.html#attr-textarea-rows>textarea</a></code>
      <td> Number of lines to show
@@ -1730,19 +1735,19 @@
     <tr><th> <code>selected</code>
      <td> <code id=attributes-3:attr-option-selected><a href=form-elements.html#attr-option-selected>option</a></code>
      <td> Whether the option is selected by default
-     <td> <a id=attributes-3:boolean-attribute-30 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-31 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>shadowrootclonable</code>
      <td> <code id=attributes-3:attr-template-shadowrootclonable><a href=scripting.html#attr-template-shadowrootclonable>template</a></code>
      <td> Sets <a id=attributes-3:clonable href=https://dom.spec.whatwg.org/#shadowroot-clonable data-x-internal=clonable>clonable</a> on a declarative shadow root
-     <td> <a id=attributes-3:boolean-attribute-31 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-32 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>shadowrootcustomelementregistry</code>
      <td> <code id=attributes-3:attr-template-shadowrootcustomelementregistry><a href=scripting.html#attr-template-shadowrootcustomelementregistry>template</a></code>
      <td> Enables declarative shadow roots to indicate they will use a custom element registry
-     <td> <a id=attributes-3:boolean-attribute-32 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-33 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>shadowrootdelegatesfocus</code>
      <td> <code id=attributes-3:attr-template-shadowrootdelegatesfocus><a href=scripting.html#attr-template-shadowrootdelegatesfocus>template</a></code>
      <td> Sets <a id=attributes-3:delegates-focus href=https://dom.spec.whatwg.org/#shadowroot-delegates-focus data-x-internal=delegates-focus>delegates focus</a> on a declarative shadow root
-     <td> <a id=attributes-3:boolean-attribute-33 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-34 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>shadowrootmode</code>
      <td> <code id=attributes-3:attr-template-shadowrootmode><a href=scripting.html#attr-template-shadowrootmode>template</a></code>
      <td> Enables streaming declarative shadow roots
@@ -1751,7 +1756,7 @@
     <tr><th> <code>shadowrootserializable</code>
      <td> <code id=attributes-3:attr-template-shadowrootserializable><a href=scripting.html#attr-template-shadowrootserializable>template</a></code>
      <td> Sets <a href=https://dom.spec.whatwg.org/#shadowroot-serializable id=attributes-3:shadow-serializable data-x-internal=shadow-serializable>serializable</a> on a declarative shadow root
-     <td> <a id=attributes-3:boolean-attribute-34 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
+     <td> <a id=attributes-3:boolean-attribute-35 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>shadowrootslotassignment</code>
      <td> <code id=attributes-3:attr-template-shadowrootslotassignment><a href=scripting.html#attr-template-shadowrootslotassignment>template</a></code>
      <td> Sets <a id=attributes-3:slot-assignment href=https://dom.spec.whatwg.org/#shadowroot-slot-assignment data-x-internal=slot-assignment>slot assignment</a> on a declarative shadow root
@@ -1830,6 +1835,10 @@
      <td> <a href=dom.html#attr-style id=attributes-3:attr-style>HTML elements</a>
      <td> Presentational and formatting instructions
      <td> CSS declarations*
+    <tr><th> <code>switch</code>
+     <td> <code id=attributes-3:attr-input-switch><a href=input.html#attr-input-switch>input</a></code>
+     <td> Whether the control is a switch
+     <td> <a id=attributes-3:boolean-attribute-36 href=common-microsyntaxes.html#boolean-attribute>Boolean attribute</a>
     <tr><th> <code>tabindex</code>
      <td> <a href=interaction.html#attr-tabindex id=attributes-3:attr-tabindex>HTML elements</a>
      <td> Whether the element is <a id=attributes-3:focusable href=interaction.html#focusable>focusable</a> and <a id=attributes-3:sequentially-focusable href=interaction.html#sequentially-focusable>sequentially focusable</a>, and
