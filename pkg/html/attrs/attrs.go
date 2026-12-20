@@ -405,6 +405,17 @@ func Crossorigin(value string) doc.IAttribute {
 	return doc.Attr("crossorigin", value)
 }
 
+// Customelementregistry
+//
+// Element(s): HTML elements.
+//
+// Description: Whether the parser should leave the element's custom element registry null.
+//
+// Value: Boolean attribute.
+func Customelementregistry(value bool) doc.IAttribute {
+	return doc.BooleanAttr("customelementregistry", value)
+}
+
 // Data
 //
 // Element(s): object.
@@ -1634,6 +1645,17 @@ func Step(value string) doc.IAttribute {
 // Value: CSS declarations*.
 func Style(value string) doc.IAttribute {
 	return doc.Attr("style", value)
+}
+
+// Switch
+//
+// Element(s): input.
+//
+// Description: Whether the control is a switch.
+//
+// Value: Boolean attribute.
+func Switch(value bool) doc.IAttribute {
+	return doc.BooleanAttr("switch", value)
 }
 
 // Tabindex
